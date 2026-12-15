@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.duckdb
+*.duckdb.wal
+data/raw/*
+!data/raw/.gitkeep
+*.egg-info/
+.idea/
